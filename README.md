@@ -1,20 +1,31 @@
-<p align="center">
-  <strong>The open source of XzeelCore Minecraft plugin.</strong>
-  </p>
+# XzeelCore
 
 <p align="center">
-    <a href="https://github.com/Xzeel/XzeelCore"><b>GitHub</b></a> •
-    <a href="https://discord.gg/UF8dSpCkFa"><b>Support</b></a>
+  <img src="assets/XzeelCore-Banner.png" alt="XzeelCore Banner" />
 </p>
 
-<p align="center"> 
-  <a href="https://discord.gg/SnnbztmqyR" target="_blank"> <img src="https://discordapp.com/api/guilds/1229380865167986718/widget.png?style=banner2"/> </a>
-  <a href="https://discord.gg/UF8dSpCkFa" target="_blank"> <img src="https://discordapp.com/api/guilds/1165612809258807316/widget.png?style=banner2"/> </a>
-</p>
+<div align="center">
+  
+  ![Loader](https://img.shields.io/badge/Loader-Paper-purple?style=for-the-badge)
+  [![Release](https://img.shields.io/github/v/release/Xzeel/xzeelcore?style=for-the-badge)](https://github.com/Xzeel/XzeelCore/releases)
 
-## 👥 Contributors
-We really appreciated if any of you can contribute to this project. To contribute to this project you can fork this repository and make a pull request, we will gladly check it out. If you have any suggestion or want to report any bug you can join this server : [Astranous Studio](https://discord.gg/UF8dSpCkFa)
+  [![Github](https://img.shields.io/github/downloads/Xzeel/xzeelcore/total?logo=github&labelColor=grat&color=black&style=for-the-badge)](https://github.com/Xzeel/XzeelCore/releases)
+[![Modrinth](https://img.shields.io/badge/dynamic/json?color=158000&label=downloads&prefix=+%20&query=downloads&url=https://api.modrinth.com/v2/project/Qtu1VSh8&logo=modrinth&style=for-the-badge)](https://modrinth.com/plugin/xzeelcore)
 
-<a href="https://github.com/Xzeel/XzeelCore/graphs/contributors">
-  <img src="https://contributors-img.web.app/image?repo=xzeel/xzeelcore" />
-</a>
+  <h3>XzeelCore is an essential library plugin designed to streamline and enhance the development process for my plugins.</h3>
+</div>
+
+<hr>
+
+> [!IMPORTANT]
+> The XzeelCore plugin is still under development. Stay tuned!
+
+<hr>
+
+## License
+
+```
+© 2026 XzeelArcadia.
+© 2025-2026 XzeelCore. All Rights Reserved.
+© 2025-2026 Lumistra. All Rights Reserved.
+```
