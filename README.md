@@ -1,7 +1,7 @@
 # XzeelCore
 
 <p align="center">
-  <img src="assets/XzeelCore-Banner.png" alt="XzeelCore Banner" />
+  <img src="assets/XzeelCore_Banner.png" alt="XzeelCore Banner" />
 </p>
 
 <div align="center">
